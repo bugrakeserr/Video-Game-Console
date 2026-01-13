@@ -1,0 +1,55 @@
+# Virtual Disk Files
+storage_vgc.img
+virtual_disk
+
+# Mount Directory
+mount/
+
+# Compiled Game Executables
+game_*
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Editor Directories and Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled Object Files
+*.o
+*.obj
+*.a
+*.so
+
+# Core Dumps
+core
+core.*
+
+# Temporary Files
+*.tmp
+*.bak
+*.log
